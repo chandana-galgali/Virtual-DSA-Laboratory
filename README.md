@@ -65,6 +65,7 @@ Virtual-DSA-Laboratory/
 
 ---
 
+<<<<<<< HEAD
 ## Run locally
 
 Requires **Node.js 18+** (LTS).
@@ -102,6 +103,8 @@ Every push to `main` triggers [`.github/workflows/deploy.yml`](.github/workflows
 
 ---
 
+=======
+>>>>>>> 9f0b58d223cdc6d9784a0f84a2c3036a53b5faf2
 ## How the code is organised
 
 * **`src/dsa/`** holds pure, framework-free implementations of every data structure and algorithm. Each operation records a list of **frames** (a snapshot of the data plus a message and the pseudocode line number).
